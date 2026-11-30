@@ -1,0 +1,31 @@
+:root{
+  --ink:#22262b; --soft:#5b6168; --line:#e3ded6; --bg:#fbfaf7; --card:#ffffff;
+  --accent:#0c6874; --accent-ink:#ffffff; --note:#f2efe9;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --ink:#e8e6e1; --soft:#a8adb3; --line:#33383e; --bg:#16191c; --card:#1e2226; --accent:#4fb3bf; --accent-ink:#0b1416; --note:#23282d; }
+}
+*{ box-sizing:border-box; }
+body{ margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+a{ color:var(--accent); }
+.wrap{ max-width:760px; margin:0 auto; padding:0 16px; }
+header.site{ border-bottom:1px solid var(--line); }
+header.site .wrap{ display:flex; align-items:center; justify-content:space-between; gap:1rem; padding-top:1rem; padding-bottom:1rem; flex-wrap:wrap; }
+.brand{ font-weight:700; font-size:1.1rem; text-decoration:none; color:var(--ink); }
+nav a{ margin-left:1rem; text-decoration:none; color:var(--soft); }
+nav a:first-child{ margin-left:0; }
+main{ padding:2rem 0 3rem; }
+h1{ font-size:2rem; line-height:1.2; margin:.2rem 0 .8rem; }
+h2{ font-size:1.3rem; margin:2rem 0 .5rem; }
+.lede{ font-size:1.1rem; color:var(--soft); }
+.byline{ color:var(--soft); font-size:.92rem; }
+.disclosure{ background:var(--note); border-radius:8px; padding:.7rem 1rem; font-size:.9rem; color:var(--soft); margin:1.2rem 0; }
+.cards{ list-style:none; padding:0; display:grid; gap:1rem; }
+.cards li{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1rem 1.2rem; }
+.cards a{ font-weight:600; text-decoration:none; }
+.cards p{ margin:.3rem 0 0; color:var(--soft); font-size:.95rem; }
+.empty{ color:var(--soft); font-style:italic; }
+.verdict{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1rem 1.2rem; margin:1.5rem 0; }
+.buy{ display:inline-block; background:var(--accent); color:var(--accent-ink); padding:.6rem 1.1rem; border-radius:8px; text-decoration:none; font-weight:600; }
+footer.site{ border-top:1px solid var(--line); color:var(--soft); font-size:.88rem; }
+footer.site .wrap{ padding-top:1.2rem; padding-bottom:2rem; }
