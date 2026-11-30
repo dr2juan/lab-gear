@@ -12,7 +12,9 @@ Plain HTML/CSS, no build step, served by GitHub Pages from `main`
 
 ## Rules
 
-- Only equipment actually used; every review includes what didn't work.
+- Hands-on reviews: only equipment actually used. Anything not tested is labelled
+  "Buyer's guide" in the byline and disclosure. Never describe use that didn't happen.
+- Every piece includes limitations, not just strengths.
 - The Amazon disclosure ("As an Amazon Associate I earn from qualifying purchases.")
   stays on every page.
 - Every affiliate link carries `rel="sponsored nofollow"`.
