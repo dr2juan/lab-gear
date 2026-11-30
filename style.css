@@ -88,6 +88,7 @@ section{ padding-block:clamp(3rem,6vw,4.6rem); }
 .disclosure{ background:var(--sand-tint); border-left:3px solid var(--line); padding:.75rem 1rem; font-size:.88rem; color:var(--ink-soft); }
 .verdict{ background:var(--white); border:1px solid var(--line); border-top:3px solid var(--accent); padding:1.5rem 1.6rem; margin-top:2.4rem !important; }
 .verdict .btn{ margin-top:1.1rem; }
+.aff-note{ margin-top:.7rem; font-size:.78rem; line-height:1.5; color:var(--ink-soft); }
 
 /* footer */
 footer.site{ background:var(--gulf); color:#aebccb; font-size:.85rem; }
